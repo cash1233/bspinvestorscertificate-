@@ -1,0 +1,130 @@
+:root {
+    --primary: #2c3e50;
+    --secondary: #3498db;
+    --accent: #e74c3c;
+    --light: #ecf0f1;
+    --dark: #2c3e50;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #f9f9f9;
+}
+
+header {
+    background-color: var(--primary);
+    color: white;
+    padding: 20px;
+    border-radius: 5px 5px 0 0;
+    text-align: center;
+}
+
+.container {
+    background-color: white;
+    border-radius: 0 0 5px 5px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    padding: 30px;
+    margin-bottom: 30px;
+}
+
+h1 {
+    color: white;
+    margin: 0;
+}
+
+h2 {
+    color: var(--primary);
+    border-bottom: 2px solid var(--secondary);
+    padding-bottom: 10px;
+    margin-top: 30px;
+}
+
+.step {
+    background-color: var(--light);
+    padding: 20px;
+    border-left: 4px solid var(--secondary);
+    margin: 20px 0;
+    border-radius: 0 5px 5px 0;
+}
+
+.step-number {
+    font-weight: bold;
+    color: var(--secondary);
+    font-size: 1.2em;
+}
+
+.pricing-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 30px 0;
+}
+
+.pricing-table th {
+    background-color: var(--primary);
+    color: white;
+    padding: 15px;
+    text-align: left;
+}
+
+.pricing-table td {
+    padding: 12px 15px;
+    border-bottom: 1px solid #ddd;
+}
+
+.pricing-table tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+.pricing-table tr:hover {
+    background-color: #e3f2fd;
+}
+
+.highlight {
+    font-weight: bold;
+    color: var(--accent);
+}
+
+.cta-button {
+    display: inline-block;
+    background-color: var(--accent);
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    margin-top: 20px;
+    transition: background-color 0.3s;
+}
+
+.cta-button:hover {
+    background-color: #c0392b;
+}
+
+.why-important {
+    background-color: #e8f4fc;
+    padding: 20px;
+    border-radius: 5px;
+    margin: 30px 0;
+}
+
+footer {
+    text-align: center;
+    margin-top: 40px;
+    color: #777;
+    font-size: 0.9em;
+}
+
+@media (max-width: 768px) {
+    body {
+        padding: 10px;
+    }
+    
+    .container {
+        padding: 15px;
+    }
+}
